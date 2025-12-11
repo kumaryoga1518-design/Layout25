@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <div class="container">
+  <div class="left-panel">
+    <img src="Rectangle 49.png" alt="Construction Illustration" />
+  </div>
+
+  <div class="right-panel">
+    <form class="login-form" onsubmit="showLoginSuccess(event)">
+      <h2>Login</h2>
+      <label>Email Address</label>
+      <input type="email" placeholder="Enter your email" required />
+
+      <label>Password</label>
+      <input type="password" placeholder="Enter your password" required />
+
+      <a href="#">Forgot password?</a>
+      <button type="submit">Login</button>
+
+      <!-- Success message hidden by default -->
+      <p class="login-success" id="login-success">✅ Login successful!</p>
+    </form>
+  </div>
+</div>
+  <script>
+  function showLoginSuccess(event) {
+    event.preventDefault(); // prevent default form submission
+
+    const message = document.getElementById("login-success");
+    message.style.display = "block"; // show success message
+
+    // redirect after 2 seconds
+    setTimeout(() => {
+      window.location.href = "index.html"; // replace with your actual home page path
+    }, 2000);
+  }
+</script>
+</body>
+</html>
